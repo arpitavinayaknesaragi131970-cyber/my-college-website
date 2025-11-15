@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Website</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">My College</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#mission">Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+          <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Background Below Navbar -->
+  <section class="hero-section">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Welcome to Our College</h1>
+      <p class="hero-subtitle">Excellence • Innovation • Discipline</p>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section id="mission" class="container my-5">
+    <div class="row g-4">
+
+      <!-- Mission -->
+      <div class="col-md-6">
+        <div class="info-box">
+          <h2 class="section-title">Our Mission</h2>
+          <ul>
+            <li>Provide high-quality education to all students.</li>
+            <li>Build strong ethical and professional values.</li>
+            <li>Promote creativity and innovation in learning.</li>
+            <li>Equip students with industry-ready skills.</li>
+            <li>Encourage research and technological advancement.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Vision -->
+      <div class="col-md-6" id="vision">
+        <div class="info-box">
+          <h2 class="section-title">Our Vision</h2>
+          <ul>
+            <li>Become a globally recognized institute.</li>
+            <li>Lead academic excellence and innovation.</li>
+            <li>Develop confident, responsible leaders.</li>
+            <li>Create a culture of lifelong learning.</li>
+            <li>Promote sustainability and social responsibility.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- College Points -->
+  <section class="container my-5">
+    <h2 class="section-title text-center mb-4">Why Choose Our College?</h2>
+
+    <div class="points-box">
+      <ul>
+        <li>Highly experienced and qualified faculty.</li>
+        <li>State-of-the-art labs & modern infrastructure.</li>
+        <li>Strong placement support with top companies.</li>
+        <li>Student-friendly campus with WiFi & facilities.</li>
+        <li>Research-focused environment with innovation hubs.</li>
+        <li>Wide range of extracurricular & sports activities.</li>
+        <li>Industry-oriented curriculum and workshops.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Campus Background Image -->
+  <section class="college-bg">
+    <div class="overlay">
+      <h2 class="bg-title">Welcome to Our Campus</h2>
+      <p class="bg-text">Excellence | Innovation | Discipline</p>
+    </div>
+  </section>
+
+
+
+<!-- College Overview / Note -->
+<section class="container my-5">
+  <h2 class="section-title text-center mb-4">About Our College</h2>
+
+  <div class="about-box shadow p-4 rounded">
+    <p>
+      Our college is recognized as one of the leading institutions committed to academic excellence, 
+      research, and holistic student development. With a modern campus, experienced faculty, 
+      and strong industry partnerships, we focus on empowering students with real-world skills 
+      and leadership qualities. We continue to encourage innovation, creativity, and discipline 
+      in all aspects of learning.
+    </p>
+  </div>
+</section>
+
+<!-- Achievements & Awards -->
+<section class="container my-5">
+  <h2 class="section-title text-center mb-4">Achievements & Awards</h2>
+
+  <div class="award-box shadow p-4 rounded">
+    <ul>
+      <li>Ranked among the Top 10 Colleges in the region for academic excellence.</li>
+      <li>NAAC Accredited with Excellent Rating.</li>
+      <li>Winner of Best Innovation Campus Award 2024.</li>
+      <li>Strong placement record with highest package of ₹18 LPA.</li>
+      <li>Recognized as a Research & Innovation Hub for Engineering and Technology.</li>
+      <li>Students secured top positions in national-level sports and hackathons.</li>
+      <li>ISO Certified institution for quality education standards.</li>
+    </ul>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Bootstrap Image Slider -->
+<section class="container my-5">
+  <h2 class="section-title text-center mb-4">Campus Gallery</h2>
+
+  <div id="collegeSlider" class="carousel slide shadow rounded" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#collegeSlider" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#collegeSlider" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#collegeSlider" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner rounded">
+      <div class="carousel-item active">
+        <img src="Image/mu2.jpg" class="d-block w-100 slider-img" alt="Campus Image 1">
+      </div>
+
+      <div class="carousel-item">
+        <img src="Image/mu3.jpg" class="d-block w-100 slider-img" alt="Campus Image 2">
+      </div>
+
+      <div class="carousel-item">
+        <img src="Image/mu5.jpg" class="d-block w-100 slider-img" alt="Campus Image 3">
+      </div>
+
+      <div class="carousel-item">
+        <img src="Image/mu3.jpg" class="d-block w-100 slider-img" alt="Campus Image 3">
+      </div>
+
+      <div class="carousel-item">
+        <img src="Image/mu2.jpg" class="d-block w-100 slider-img" alt="Campus Image 3">
+      </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#collegeSlider" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#collegeSlider" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Highlights Grid -->
+  <section id="highlights" class="container my-5">
+    <h2 class="section-title text-center">College Highlights</h2>
+
+    <div class="grid-section">
+      <div class="grid-box">Modern Infrastructure</div>
+      <div class="grid-box">Experienced Faculty</div>
+      <div class="grid-box">Research Labs</div>
+      <div class="grid-box">Placements & Internships</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="container my-5">
+    <h2 class="section-title text-center">FAQ</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            What courses do you offer?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Engineering, Management, Commerce, Arts & Science programs.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            How are placements?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Many top companies visit our campus offering excellent salary packages.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
